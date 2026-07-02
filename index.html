@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://kit.fontawesome.com/e21f939053.js" crossorigin="anonymous"></script>
+<title>sunset rooftop — Menu</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+
+  :root{
+    --bg:#fefefe56;
+    --red:#000000;
+    
+    --maroon:#d1b31e;
+    --gold:#d9a441;
+    --line:#3a3a3a;
+  }
+  
+  body{
+    background:var(--bg);
+    color:black;
+    font-family:'Georgia', 'Times New Roman', serif;
+    line-height:1.5;
+  }
+  header{
+    text-align:center;
+    padding:60px 20px 30px;
+    border-bottom:2px solid var(--red);
+   
+  }
+  .logo{
+    
+    padding:30px 50px;
+  }
+  .logo .sunsetrooftop{
+    font-size:4rem;
+    font-weight:bold;
+    letter-spacing:4px;
+    font-family:'Trebuchet MS', sans-serif;
+  }
+  
+  .tagline{
+    margin-top:10px;
+    font-style:italic;
+    color:black;
+  }
+  nav{
+    position:sticky;
+    top:0;
+    background:var(--bg);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    padding:15px;
+    border-bottom:1px solid var(--line);
+    z-index:10;
+  }
+  nav a{
+    color:black;
+    text-decoration:none;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.85rem;
+    letter-spacing:1px;
+    padding:6px 14px;
+    border:2px solid rgb(217, 164, 66);
+    border-radius:20px;
+    transition:.2s;
+    background:white;
+    transition: transform .2s;
+  }
+  nav a:hover, nav a:focus{
+    background:rgb(217, 164, 66);
+    color:black;
+    transform: scale(1.5);
+  }
+  main{
+    max-width:480px;
+    margin:0 auto;
+    padding:30px 16px 60px;
+  }
+  section{
+    margin-bottom:50px;
+  }
+  /* Images du menu : plein écran mobile, ratio naturel, jamais coupées */
+  .menu-img{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.15);
+  }
+  
+  h2.section-title::after{
+    content:"";
+    display:block;
+    width:60px;
+    height:3px;
+    background:var(--gold);
+    margin:10px auto 0;
+  }
+  h3.sub-title{
+    font-family:'Trebuchet MS', sans-serif;
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:1.2rem;
+    margin:30px 0 12px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:6px;
+  }
+
+ 
+
+  footer{
+    text-align:center;
+    padding:50px 20px;
+    border-top:2px solid var(--red);
+  }
+  footer .res-label{color:#bbb;font-size:0.9rem;}
+  footer .res-number{
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:1.8rem;
+    font-weight:bold;
+    color:var(--gold);
+    margin:6px 0 20px;
+  }
+  footer .socials{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:0.95rem;
+
+  }
+  footer .hashtag{
+    margin-top:25px;
+    font-family:'Trebuchet MS', sans-serif;
+    letter-spacing:3px;
+    color:var(--red);
+    font-weight:bold;
+  }
+  footer .socials{
+    flex-direction:column;
+    align-items:center;
+    gap:14px;
+  }
+  .footer-logo{
+    width:140px;
+    height:auto;
+    border-radius:50%;
+    display:block;
+  }
+
+  /* Adaptation aux écrans de téléphone */
+  @media(max-width:640px){
+    header{padding:36px 16px 20px;}
+    .logo{padding:10px 16px;}
+    .logo .sunsetrooftop{font-size:2.2rem;letter-spacing:2px;}
+    nav{gap:8px;padding:12px 8px;}
+    nav a{font-size:0.78rem;padding:5px 10px;}
+    /* Pas d'agrandissement au tap sur mobile (déborde de l'écran) */
+    nav a:hover, nav a:focus{transform:none;}
+    h2.section-title{font-size:1.6rem;}
+    h3.sub-title{font-size:1.05rem;}
+  }
+</style>
+
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="sunsetrooftop">SUNSET ROOFTOP</div>
+    
+  </div>
+  <p class="tagline">Bar — Tapas — Cocktails</p>
+</header>
+
+<nav>
+  <a href="#acceuil">Acceuil</a>
+  <a href="#tapas">Tapas</a>
+  <a href="#vins et champagnes">Vins &amp; Champagne</a>
+  <a href="#apero et tequila">Apero &amp; Tequila</a>
+  <a href="#softs">Bières &amp; Softs</a>
+  <a href="#cocktails">Cocktails</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <!-----menu sunset-->
+<section id="acceuil">
+    <h2 class="section-title">MENU</h2>
+
+    <h3 class="sub-title"> Acceuil </h3>
+        <img src="image/page d'acceuil.jpg" alt="menu sunset" class="menu-img">
+      
+
+  </section>
+  <!-- TAPAS -->
+  <section id="tapas">
+    <h2 class="section-title">Tapas</h2>
+
+    <h3 class="sub-title">Tapas sunset </h3>
+    
+        <img src="image/tapas.jpg" alt="Tapas" class="menu-img">
+  </section>
+
+  <!-- VINS -->
+  <section id="vins et champagnes">
+    <h2 class="section-title">Vins &amp; Champagne</h2>
+
+    <h3 class="sub-title">wine list </h3>
+    <img src="image/vin et champagnes1.jpg" alt="Vins et Champagnes" class="menu-img">
+  </section>
+
+  <!-- APERO ET TEQUILA -->
+  <section id="apero et tequila">
+    <h2 class="section-title">Apero &amp; Tequila</h2>
+
+    <div class="col-2">
+      <div>
+        <h3 class="sub-title">Whisky</h3>
+        <img src="image/apperitif et tequila2.jpg" alt="Whisky" class="menu-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- SOFT / BIERES -->
+  <section id="softs">
+    <h2 class="section-title">Bières &amp; Softs</h2>
+
+    <div class="col-2">
+      <div>
+        <h3 class="sub-title">Bières</h3>
+        <img src="image/jus et softs.jpg" alt="Bières et Softs" class="menu-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- COCKTAILS -->
+  <section id="cocktails">
+    <h2 class="section-title">Cocktails</h2>
+
+    <h3 class="sub-title">Alcools et sans alcool &amp; cocktails</h3>
+    <div class="cocktail-grid">
+
+        <img src="image/cocktails alcool et sans alcool.jpg" alt="Cocktails avec alcool" class="menu-img">
+      
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="socials">
+    <img src="image/sunset.jpg" alt="Sunset Rooftop" class="footer-logo">
+     <a href="https://www.tiktok.com/@sunsetrooftop21?_r=1&_t=ZS-97BWr6nqy0m" target="_blank" rel="noopener noreferrer">Rejoignez-Nous sur TikTok</a><i class="fa-brands fa-tiktok"></i>
+  </div>
+  <p class="res-label">Réservation</p>
+  <p class="res-number">074251980</p>
+  <p class="hashtag">#sunset rooftop</p>
+</footer>
+
+</body>
+</html>
